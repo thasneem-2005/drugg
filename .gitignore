@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Data files
+data/raw/*
+data/processed/*
+data/graph/*
+
+# Model files
+models/*.pt
+models/*.pth
+
+# Generated outputs
+outputs/*
+
+# Environment variables
+.env
